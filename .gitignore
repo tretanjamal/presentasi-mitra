@@ -1,0 +1,7 @@
+# bahan kerja klip (besar, dibuat ulang dengan tools/klip/rekam-gim.js dan render.js)
+tools/klip/gim/
+tools/klip/out/
+# catatan kerja lokal
+LANJUTAN.md
+__pycache__/
+*.baru.mp4

@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Secret of the Golden Harvest · MITRA Final Presentation</title>
+<meta name="description" content="MITRA final presentation by Jamaluddin (UPTD SMPN 2 Robatal): an AI-assisted, game-based narrative text lesson for Grade 8.">
+<meta name="theme-color" content="#0C231B">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23153A2D'/%3E%3Cpath d='M32 50V24' stroke='%23E8A92A' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 24c-6 0-9-4-9-10 6 0 9 4 9 10zm0 0c6 0 9-4 9-10-6 0-9 4-9 10zm0 12c-6 0-9-4-9-10 6 0 9 4 9 10zm0 0c6 0 9-4 9-10-6 0-9 4-9 10z' fill='%23E8A92A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/deck.css">
+</head>
+<body>
+
+<!-- ============================ ikon (SVG sprite) ============================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5M12 5V2.2l3 1.4-3 1.4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"/><path d="M2.6 20c.8-3.6 3.3-5.5 6.4-5.5s5.6 1.9 6.4 5.5"/><path d="M16 4.7a3.4 3.4 0 0 1 0 6.6M18 14.8c1.9.7 3 2.4 3.4 5.2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c2.5-1 5.5-1 9 1 3.5-2 6.5-2 9-1v13c-2.5-1-5.5-1-9 1-3.5-2-6.5-2-9-1z"/><path d="M12 6.5v13"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-lang" viewBox="0 0 24 24"><path d="M4 4.5h10a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2z"/><path d="M18.5 8.5H20a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-3a2 2 0 0 1-1.9-1.4"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-9.8A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7.5 2.6C19.5 15.6 12 20 12 20z"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13c0-4-3-6.5-7-6.5 0 4 3 6.5 7 6.5z"/><path d="M12 11c0-3.5 2.5-6 6.5-6 0 3.5-2.5 6-6.5 6z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="i-wheat" viewBox="0 0 24 24"><path d="M12 22V3.5"/><path d="M12 9c-2.2 0-3.6-1.6-3.6-3.8C10.6 5.2 12 6.8 12 9zm0 0c2.2 0 3.6-1.6 3.6-3.8C13.4 5.2 12 6.8 12 9zm0 5c-2.2 0-3.6-1.6-3.6-3.8 2.2 0 3.6 1.6 3.6 3.8zm0 0c2.2 0 3.6-1.6 3.6-3.8-2.2 0-3.6 1.6-3.6 3.8zm0 5c-2.2 0-3.6-1.6-3.6-3.8 2.2 0 3.6 1.6 3.6 3.8zm0 0c2.2 0 3.6-1.6 3.6-3.8-2.2 0-3.6 1.6-3.6 3.8z"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 8h6M7 11h4"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 3.9 4.9l-.7 3a2.6 2.6 0 0 1-4.6 1L15 15H9l-1.6 1.9a2.6 2.6 0 0 1-4.6-1l-.7-3A4 4 0 0 1 6 8z"/><path d="M8 10.5v3M6.5 12h3M15.5 11.3h.01M17.5 13h.01"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11 3l1.8 4.7 4.7 1.8-4.7 1.8L11 16l-1.8-4.7L4.5 9.5l4.7-1.8z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.2-7.5 9.5-4.4-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 4.2 2.6 17.6A2 2 0 0 0 4.3 20.6h15.4a2 2 0 0 0 1.7-3L13.7 4.2a2 2 0 0 0-3.4 0z"/><path d="M12 9.5V14M12 17.2h.01"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><path d="M8.5 18.5H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11.5l-2 4 2 4H5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16"/><rect x="5.5" y="11" width="3" height="6" rx="1"/><rect x="10.5" y="7" width="3" height="10" rx="1"/><rect x="15.5" y="4" width="3" height="13" rx="1"/></symbol>
+    <symbol id="i-mirror" viewBox="0 0 24 24"><ellipse cx="12" cy="9.5" rx="6" ry="7"/><path d="M12 16.5V21M8.5 21h7M9.4 7.6l3-2.2M9.6 10.6l4.6-3.4"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1.2-4.6L15.6 5a2 2 0 0 1 2.8 0l.6.6a2 2 0 0 1 0 2.8L8.6 18.8z"/><path d="M13.5 7l3.5 3.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 17H10l-5 4v-4H4a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 4 5z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.8"/><path d="M21 16l-5.5-5.5L5 20"/></symbol>
+    <symbol id="i-device" viewBox="0 0 24 24"><rect x="2.5" y="4" width="13" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="17.5" y="8" width="4" height="11" rx="1"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5l9 5 9-5"/><path d="M3 17l9 5 9-5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6h16M4 10.5h16M4 15h11M4 19.5h7"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><path d="M14.5 4.5l5 5L11 18l-5-5z"/><path d="M6 13c-2 0-3 1.5-3 3.5 0 1.4-.5 2.2-1 2.5 2.5 1 6 .5 7-2.5"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5.5l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="15.5" r="2.5"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 8.5h4M3 15.5h4M17 8.5h4M17 15.5h4"/></symbol>
+    <symbol id="i-timeroff" viewBox="0 0 24 24"><path d="M9.5 2.5h5M12 9v2.5"/><path d="M7.2 8.2A8 8 0 0 0 17.8 18.8M19.4 15.6A8 8 0 0 0 8.4 4.6"/><path d="M3 3l18 18"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="14" height="13" rx="2"/><path d="M16.5 10.5l5-3v9l-5-3"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></symbol>
+    <symbol id="i-cv" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><circle cx="12" cy="9" r="2.6"/><path d="M7.5 15.5c.8-1.8 2.4-2.7 4.5-2.7s3.7.9 4.5 2.7M8 18.5h8"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/></symbol>
+    <symbol id="hills-light" viewBox="0 0 1920 120" preserveAspectRatio="none">
+      <path d="M0 62C210 30 380 40 600 64s420 2 640-10 440 2 680 26V120H0z" fill="#7CC14A" opacity=".16"/>
+      <path d="M0 88c260-26 520-20 800 0s560 14 820-6c120-9 220-6 300 2V120H0z" fill="#1F6B4A" opacity=".13"/>
+      <path d="M0 106c300-12 640-10 980 0s620 6 940-4V120H0z" fill="#C98F52" opacity=".16"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="viewport">
+<main id="stage" aria-live="polite">
+
+<!-- ================================ SAMPUL ================================ -->
+<section class="slide dark" id="s-cover" data-title="The Secret of the Golden Harvest" data-label="Start" aria-label="Title">
+  <div class="grains" aria-hidden="true"></div>
+  <div class="hills" aria-hidden="true">
+    <svg viewBox="0 0 1920 300" preserveAspectRatio="none">
+      <path d="M0 170C240 110 420 120 640 160s400-40 660-50 420 40 620 20V300H0z" fill="#1d5c44" opacity=".55"/>
+      <path d="M0 222c300-50 520-30 760-7s440-35 700-40c200-3 340 25 460 15V300H0z" fill="#E8A92A" opacity=".14"/>
+      <path d="M0 256c260-25 560-15 860 3s540-20 1060-12V300H0z" fill="#0b231a" opacity=".85"/>
+    </svg>
+  </div>
+  <div class="cover-left">
+    <div class="kicker"><svg class="i" style="font-size:26px"><use href="#i-wheat"/></svg>MITRA · Final presentation</div>
+    <div class="program">Microcredential Institute for Teaching Readiness with AI</div>
+    <h1 class="cover-title">The Secret of the <span>Golden Harvest</span></h1>
+    <div class="cover-rule"></div>
+    <p class="cover-sub">An inclusive, game-based narrative text lesson for Grade 8. Planned with AI, decided by the teacher.</p>
+    <div class="presenter">
+      <img src="assets/img/pengembang.webp" alt="Photo of Jamaluddin">
+      <div>
+        <div class="nm">Jamaluddin</div>
+        <div class="rl">English teacher · UPTD SMPN 2 Robatal · Tim 7</div>
+      </div>
+    </div>
+  </div>
+  <div class="cover-art" aria-hidden="true">
+    <div class="tilt">
+      <div class="book"><img src="assets/img/muat_buku.webp" alt=""></div>
+      <div class="tag">Lost in the Storybook World</div>
+      <div class="badge b1"><img src="assets/img/por_nadia_senang.webp" alt=""></div>
+      <div class="badge b2"><img src="assets/img/por_bayu_senang.webp" alt=""></div>
+      <div class="badge b3"><img src="assets/img/por_raja_gagak_marah.webp" alt=""></div>
+    </div>
+  </div>
+  <div class="begin"><span class="key">→</span> Press to begin</div>
+</section>
+
+<!-- ============================ 1 · ABOUT ME ============================== -->
+<section class="slide light" id="s-about" data-title="About me and my class" data-label="1" aria-label="About me and my class">
+  <div class="hills" aria-hidden="true"><svg><use href="#hills-light"/></svg></div>
+  <header class="head">
+    <div class="kicker"><span class="num">1</span>About me and my class<span class="sep"></span><span class="time">1 min</span></div>
+    <h2 class="h1">One teacher, 13 learners, three languages</h2>
+  </header>
+  <div class="about-photo">
+    <div class="polaroid">
+      <div class="tape t1"></div>
+      <img src="assets/img/pengembang.webp" alt="Jamaluddin">
+      <div class="cap"><b>Jamaluddin</b><span>English teacher · Tim 7</span></div>
+    </div>
+  </div>
+  <div class="about-main">
+    <div class="school-card card">
+      <div class="ic"><svg class="i"><use href="#i-school"/></svg></div>
+      <div class="st"><b>UPTD SMPN 2 Robatal</b><span>A public junior high school in Robatal, Sampang, Madura, East Java</span></div>
+      <svg class="island" viewBox="3 138 533 227" role="img" aria-label="Map of Madura island: Robatal is in Sampang regency">
+        <g fill="none" stroke="#1F6B4A" stroke-width="5" stroke-linejoin="round"><path d="M148.5 188.5Q156 188 160.0 188.0Q164 188 174.5 190.5Q185 193 182.5 199.5Q180 206 177.0 206.5Q174 207 172.5 208.5Q171 210 171.0 214.0Q171 218 175.5 220.0Q180 222 179.0 223.5Q178 225 178.0 228.5Q178 232 179.0 232.5Q180 233 180.0 234.0Q180 235 181.5 236.5Q183 238 187.5 238.5Q192 239 190.0 244.5Q188 250 184.5 251.0Q181 252 181.0 261.5Q181 271 178.5 273.5Q176 276 176.0 278.5Q176 281 175.0 282.5Q174 284 174.5 290.0Q175 296 172.5 297.5Q170 299 170.0 303.5Q170 308 171.0 308.5Q172 309 172.5 311.5Q173 314 168.0 314.5Q163 315 161.0 318.5Q159 322 159.0 326.5Q159 331 158.0 332.5Q157 334 155.5 335.0Q154 336 145.0 332.5Q136 329 130.0 328.5Q124 328 122.0 326.5Q120 325 109.0 323.0Q98 321 96.0 319.0Q94 317 86.0 316.5Q78 316 75.0 315.0Q72 314 65.0 314.0Q58 314 50.0 317.5Q42 321 36.5 321.0Q31 321 30.5 320.0Q30 319 29.0 319.0Q28 319 26.0 316.0Q24 313 24.0 311.0Q24 309 25.5 306.0Q27 303 28.0 296.0Q29 289 27.0 286.5Q25 284 23.0 283.5Q21 283 18.5 279.5Q16 276 16.0 272.5Q16 269 14.5 267.0Q13 265 14.5 263.5Q16 262 16.5 259.5Q17 257 18.5 256.5Q20 256 23.5 258.0Q27 260 28.5 260.0Q30 260 30.0 263.0Q30 266 32.0 268.5Q34 271 38.5 271.0Q43 271 45.0 269.0Q47 267 47.0 264.0Q47 261 44.0 258.0Q41 255 41.0 253.0Q41 251 49.5 242.5Q58 234 62.5 227.5Q67 221 68.5 220.5Q70 220 70.0 218.5Q70 217 71.5 215.5Q73 214 75.0 213.5Q77 213 77.0 208.0Q77 203 81.0 201.5Q85 200 85.0 197.0Q85 194 86.0 193.0Q87 192 91.5 192.0Q96 192 98.0 191.0Q100 190 119.0 190.5Q138 191 139.5 190.0Q141 189 148.5 188.5Z"/><path d="M227.0 193.5Q231 192 266.0 192.5Q301 193 300.5 199.0Q300 205 298.5 206.0Q297 207 296.0 210.5Q295 214 293.5 215.5Q292 217 289.5 217.5Q287 218 287.0 220.5Q287 223 285.5 224.0Q284 225 284.0 226.0Q284 227 282.5 227.5Q281 228 280.0 233.5Q279 239 275.5 241.5Q272 244 272.0 248.0Q272 252 273.5 254.5Q275 257 275.0 264.0Q275 271 271.5 272.0Q268 273 268.0 282.0Q268 291 268.5 295.0Q269 299 270.0 300.5Q271 302 271.0 305.5Q271 309 273.5 310.5Q276 312 276.5 318.0Q277 324 275.5 326.5Q274 329 274.0 331.5Q274 334 273.5 335.0Q273 336 255.0 336.0Q237 336 240.0 333.0Q243 330 243.0 326.0Q243 322 241.0 320.5Q239 319 234.5 319.0Q230 319 228.0 321.0Q226 323 226.0 327.5Q226 332 227.0 333.5Q228 335 218.5 335.5Q209 336 207.5 333.0Q206 330 200.5 330.0Q195 330 194.5 333.0Q194 336 177.5 336.0Q161 336 162.5 334.5Q164 333 164.0 327.5Q164 322 165.5 320.5Q167 319 168.0 323.0Q169 327 173.5 326.5Q178 326 178.0 319.0Q178 312 176.5 308.5Q175 305 173.5 304.0Q172 303 176.0 300.0Q180 297 180.0 292.0Q180 287 179.0 286.0Q178 285 179.5 281.5Q181 278 183.0 277.0Q185 276 184.5 266.0Q184 256 187.5 256.0Q191 256 193.0 251.0Q195 246 195.0 240.5Q195 235 193.5 234.0Q192 233 188.0 232.5Q184 232 183.0 230.5Q182 229 182.0 223.5Q182 218 179.0 217.0Q176 216 176.0 214.0Q176 212 180.0 210.0Q184 208 185.5 203.0Q187 198 189.5 196.0Q192 194 207.5 194.5Q223 195 227.0 193.5Z"/><path d="M342.0 192.5Q349 191 355.5 191.0Q362 191 363.0 192.0Q364 193 364.0 196.5Q364 200 363.0 200.5Q362 201 362.0 203.5Q362 206 359.5 207.5Q357 209 357.0 214.5Q357 220 356.0 222.0Q355 224 353.0 224.0Q351 224 348.0 227.0Q345 230 345.0 233.0Q345 236 346.5 238.0Q348 240 348.0 242.0Q348 244 345.5 245.0Q343 246 343.0 252.5Q343 259 347.0 260.5Q351 262 350.0 263.5Q349 265 349.5 271.0Q350 277 352.5 280.5Q355 284 357.0 285.0Q359 286 357.5 287.5Q356 289 356.0 293.5Q356 298 359.5 298.5Q363 299 362.0 300.0Q361 301 360.5 300.0Q360 299 355.5 299.5Q351 300 350.5 304.5Q350 309 348.0 309.5Q346 310 346.5 314.5Q347 319 344.5 319.0Q342 319 341.5 317.0Q341 315 337.5 315.5Q334 316 334.0 318.0Q334 320 333.0 320.5Q332 321 332.0 325.5Q332 330 334.5 330.5Q337 331 337.0 333.0Q337 335 338.5 335.5Q340 336 340.5 338.0Q341 340 342.0 340.0Q343 340 341.5 342.0Q340 344 338.5 344.5Q337 345 336.5 346.5Q336 348 334.0 348.5Q332 349 332.0 350.5Q332 352 329.5 353.5Q327 355 324.5 355.0Q322 355 322.0 354.0Q322 353 321.0 352.5Q320 352 321.5 351.5Q323 351 323.0 348.0Q323 345 319.5 342.5Q316 340 297.5 338.5Q279 337 280.0 336.5Q281 336 281.0 320.5Q281 305 279.0 304.5Q277 304 276.5 302.0Q276 300 274.0 298.5Q272 297 274.0 294.5Q276 292 276.0 284.5Q276 277 278.0 276.0Q280 275 280.0 269.0Q280 263 279.5 259.5Q279 256 276.5 255.0Q274 254 275.0 253.0Q276 252 276.0 248.5Q276 245 277.5 245.0Q279 245 281.0 243.5Q283 242 283.0 237.0Q283 232 286.0 232.0Q289 232 290.5 228.5Q292 225 292.0 222.5Q292 220 295.5 219.5Q299 219 299.0 217.0Q299 215 300.0 212.5Q301 210 302.5 209.0Q304 208 304.0 204.5Q304 201 305.5 198.0Q307 195 321.0 194.5Q335 194 342.0 192.5Z"/><path d="M435.0 186.0Q451 182 459.0 183.0Q467 184 467.5 185.0Q468 186 473.5 187.5Q479 189 484.0 192.5Q489 196 490.5 196.0Q492 196 499.0 200.0Q506 204 508.5 204.5Q511 205 518.5 215.5Q526 226 517.5 228.0Q509 230 505.0 233.5Q501 237 493.5 237.0Q486 237 479.5 240.0Q473 243 471.5 245.0Q470 247 466.0 246.5Q462 246 461.5 249.5Q461 253 462.5 254.5Q464 256 466.0 256.0Q468 256 468.5 258.0Q469 260 466.0 258.0Q463 256 459.0 256.0Q455 256 453.5 254.0Q452 252 449.0 251.0Q446 250 447.0 248.0Q448 246 448.0 243.0Q448 240 446.5 238.0Q445 236 440.5 235.5Q436 235 434.5 236.0Q433 237 432.0 238.5Q431 240 431.0 243.0Q431 246 433.5 248.5Q436 251 438.5 251.0Q441 251 440.5 252.5Q440 254 437.0 254.0Q434 254 433.5 255.0Q433 256 430.0 256.5Q427 257 427.0 261.5Q427 266 429.5 269.0Q432 272 436.0 272.0Q440 272 442.0 270.5Q444 269 444.5 270.0Q445 271 443.5 272.0Q442 273 442.0 276.0Q442 279 442.5 280.5Q443 282 446.0 284.0Q449 286 450.5 288.5Q452 291 451.5 293.5Q451 296 439.5 296.0Q428 296 423.5 294.0Q419 292 411.5 292.0Q404 292 402.5 290.5Q401 289 397.0 289.0Q393 289 390.5 288.0Q388 287 383.5 287.0Q379 287 375.5 290.0Q372 293 370.5 293.0Q369 293 368.5 294.5Q368 296 363.5 296.0Q359 296 359.0 294.5Q359 293 360.5 291.5Q362 290 362.0 286.5Q362 283 360.0 282.0Q358 281 356.0 278.0Q354 275 353.0 270.5Q352 266 353.5 265.0Q355 264 355.0 261.0Q355 258 351.0 256.5Q347 255 346.5 254.0Q346 253 349.0 248.0Q352 243 352.0 240.0Q352 237 350.0 235.0Q348 233 349.5 232.5Q351 232 352.0 230.0Q353 228 355.0 228.0Q357 228 359.0 226.0Q361 224 361.0 219.0Q361 214 362.5 212.5Q364 211 365.0 207.0Q366 203 367.0 202.5Q368 202 368.0 196.0Q368 190 371.5 189.0Q375 188 381.5 188.0Q388 188 390.5 189.0Q393 190 406.0 190.0Q419 190 435.0 186.0Z"/><path d="M470.0 267.5Q471 266 478.0 269.0Q485 272 495.5 272.0Q506 272 509.5 274.5Q513 277 512.5 281.5Q512 286 510.5 286.5Q509 287 506.5 285.0Q504 283 494.5 282.5Q485 282 483.0 280.5Q481 279 478.5 278.5Q476 278 473.5 276.0Q471 274 471.0 272.5Q471 271 470.0 270.0Q469 269 470.0 267.5Z"/></g>
+        <g stroke="#FFFDF7" stroke-width="1.6" stroke-linejoin="round"><path d="M148.5 188.5Q156 188 160.0 188.0Q164 188 174.5 190.5Q185 193 182.5 199.5Q180 206 177.0 206.5Q174 207 172.5 208.5Q171 210 171.0 214.0Q171 218 175.5 220.0Q180 222 179.0 223.5Q178 225 178.0 228.5Q178 232 179.0 232.5Q180 233 180.0 234.0Q180 235 181.5 236.5Q183 238 187.5 238.5Q192 239 190.0 244.5Q188 250 184.5 251.0Q181 252 181.0 261.5Q181 271 178.5 273.5Q176 276 176.0 278.5Q176 281 175.0 282.5Q174 284 174.5 290.0Q175 296 172.5 297.5Q170 299 170.0 303.5Q170 308 171.0 308.5Q172 309 172.5 311.5Q173 314 168.0 314.5Q163 315 161.0 318.5Q159 322 159.0 326.5Q159 331 158.0 332.5Q157 334 155.5 335.0Q154 336 145.0 332.5Q136 329 130.0 328.5Q124 328 122.0 326.5Q120 325 109.0 323.0Q98 321 96.0 319.0Q94 317 86.0 316.5Q78 316 75.0 315.0Q72 314 65.0 314.0Q58 314 50.0 317.5Q42 321 36.5 321.0Q31 321 30.5 320.0Q30 319 29.0 319.0Q28 319 26.0 316.0Q24 313 24.0 311.0Q24 309 25.5 306.0Q27 303 28.0 296.0Q29 289 27.0 286.5Q25 284 23.0 283.5Q21 283 18.5 279.5Q16 276 16.0 272.5Q16 269 14.5 267.0Q13 265 14.5 263.5Q16 262 16.5 259.5Q17 257 18.5 256.5Q20 256 23.5 258.0Q27 260 28.5 260.0Q30 260 30.0 263.0Q30 266 32.0 268.5Q34 271 38.5 271.0Q43 271 45.0 269.0Q47 267 47.0 264.0Q47 261 44.0 258.0Q41 255 41.0 253.0Q41 251 49.5 242.5Q58 234 62.5 227.5Q67 221 68.5 220.5Q70 220 70.0 218.5Q70 217 71.5 215.5Q73 214 75.0 213.5Q77 213 77.0 208.0Q77 203 81.0 201.5Q85 200 85.0 197.0Q85 194 86.0 193.0Q87 192 91.5 192.0Q96 192 98.0 191.0Q100 190 119.0 190.5Q138 191 139.5 190.0Q141 189 148.5 188.5Z" fill="#E4EDD6"/><path d="M342.0 192.5Q349 191 355.5 191.0Q362 191 363.0 192.0Q364 193 364.0 196.5Q364 200 363.0 200.5Q362 201 362.0 203.5Q362 206 359.5 207.5Q357 209 357.0 214.5Q357 220 356.0 222.0Q355 224 353.0 224.0Q351 224 348.0 227.0Q345 230 345.0 233.0Q345 236 346.5 238.0Q348 240 348.0 242.0Q348 244 345.5 245.0Q343 246 343.0 252.5Q343 259 347.0 260.5Q351 262 350.0 263.5Q349 265 349.5 271.0Q350 277 352.5 280.5Q355 284 357.0 285.0Q359 286 357.5 287.5Q356 289 356.0 293.5Q356 298 359.5 298.5Q363 299 362.0 300.0Q361 301 360.5 300.0Q360 299 355.5 299.5Q351 300 350.5 304.5Q350 309 348.0 309.5Q346 310 346.5 314.5Q347 319 344.5 319.0Q342 319 341.5 317.0Q341 315 337.5 315.5Q334 316 334.0 318.0Q334 320 333.0 320.5Q332 321 332.0 325.5Q332 330 334.5 330.5Q337 331 337.0 333.0Q337 335 338.5 335.5Q340 336 340.5 338.0Q341 340 342.0 340.0Q343 340 341.5 342.0Q340 344 338.5 344.5Q337 345 336.5 346.5Q336 348 334.0 348.5Q332 349 332.0 350.5Q332 352 329.5 353.5Q327 355 324.5 355.0Q322 355 322.0 354.0Q322 353 321.0 352.5Q320 352 321.5 351.5Q323 351 323.0 348.0Q323 345 319.5 342.5Q316 340 297.5 338.5Q279 337 280.0 336.5Q281 336 281.0 320.5Q281 305 279.0 304.5Q277 304 276.5 302.0Q276 300 274.0 298.5Q272 297 274.0 294.5Q276 292 276.0 284.5Q276 277 278.0 276.0Q280 275 280.0 269.0Q280 263 279.5 259.5Q279 256 276.5 255.0Q274 254 275.0 253.0Q276 252 276.0 248.5Q276 245 277.5 245.0Q279 245 281.0 243.5Q283 242 283.0 237.0Q283 232 286.0 232.0Q289 232 290.5 228.5Q292 225 292.0 222.5Q292 220 295.5 219.5Q299 219 299.0 217.0Q299 215 300.0 212.5Q301 210 302.5 209.0Q304 208 304.0 204.5Q304 201 305.5 198.0Q307 195 321.0 194.5Q335 194 342.0 192.5Z" fill="#E9F0DE"/><path d="M435.0 186.0Q451 182 459.0 183.0Q467 184 467.5 185.0Q468 186 473.5 187.5Q479 189 484.0 192.5Q489 196 490.5 196.0Q492 196 499.0 200.0Q506 204 508.5 204.5Q511 205 518.5 215.5Q526 226 517.5 228.0Q509 230 505.0 233.5Q501 237 493.5 237.0Q486 237 479.5 240.0Q473 243 471.5 245.0Q470 247 466.0 246.5Q462 246 461.5 249.5Q461 253 462.5 254.5Q464 256 466.0 256.0Q468 256 468.5 258.0Q469 260 466.0 258.0Q463 256 459.0 256.0Q455 256 453.5 254.0Q452 252 449.0 251.0Q446 250 447.0 248.0Q448 246 448.0 243.0Q448 240 446.5 238.0Q445 236 440.5 235.5Q436 235 434.5 236.0Q433 237 432.0 238.5Q431 240 431.0 243.0Q431 246 433.5 248.5Q436 251 438.5 251.0Q441 251 440.5 252.5Q440 254 437.0 254.0Q434 254 433.5 255.0Q433 256 430.0 256.5Q427 257 427.0 261.5Q427 266 429.5 269.0Q432 272 436.0 272.0Q440 272 442.0 270.5Q444 269 444.5 270.0Q445 271 443.5 272.0Q442 273 442.0 276.0Q442 279 442.5 280.5Q443 282 446.0 284.0Q449 286 450.5 288.5Q452 291 451.5 293.5Q451 296 439.5 296.0Q428 296 423.5 294.0Q419 292 411.5 292.0Q404 292 402.5 290.5Q401 289 397.0 289.0Q393 289 390.5 288.0Q388 287 383.5 287.0Q379 287 375.5 290.0Q372 293 370.5 293.0Q369 293 368.5 294.5Q368 296 363.5 296.0Q359 296 359.0 294.5Q359 293 360.5 291.5Q362 290 362.0 286.5Q362 283 360.0 282.0Q358 281 356.0 278.0Q354 275 353.0 270.5Q352 266 353.5 265.0Q355 264 355.0 261.0Q355 258 351.0 256.5Q347 255 346.5 254.0Q346 253 349.0 248.0Q352 243 352.0 240.0Q352 237 350.0 235.0Q348 233 349.5 232.5Q351 232 352.0 230.0Q353 228 355.0 228.0Q357 228 359.0 226.0Q361 224 361.0 219.0Q361 214 362.5 212.5Q364 211 365.0 207.0Q366 203 367.0 202.5Q368 202 368.0 196.0Q368 190 371.5 189.0Q375 188 381.5 188.0Q388 188 390.5 189.0Q393 190 406.0 190.0Q419 190 435.0 186.0Z" fill="#DFEACF"/><path d="M470.0 267.5Q471 266 478.0 269.0Q485 272 495.5 272.0Q506 272 509.5 274.5Q513 277 512.5 281.5Q512 286 510.5 286.5Q509 287 506.5 285.0Q504 283 494.5 282.5Q485 282 483.0 280.5Q481 279 478.5 278.5Q476 278 473.5 276.0Q471 274 471.0 272.5Q471 271 470.0 270.0Q469 269 470.0 267.5Z" fill="#DFEACF"/></g>
+        <g fill="#1F6B4A" stroke="#E8A92A" stroke-width="2.4" stroke-linejoin="round"><path d="M227.0 193.5Q231 192 266.0 192.5Q301 193 300.5 199.0Q300 205 298.5 206.0Q297 207 296.0 210.5Q295 214 293.5 215.5Q292 217 289.5 217.5Q287 218 287.0 220.5Q287 223 285.5 224.0Q284 225 284.0 226.0Q284 227 282.5 227.5Q281 228 280.0 233.5Q279 239 275.5 241.5Q272 244 272.0 248.0Q272 252 273.5 254.5Q275 257 275.0 264.0Q275 271 271.5 272.0Q268 273 268.0 282.0Q268 291 268.5 295.0Q269 299 270.0 300.5Q271 302 271.0 305.5Q271 309 273.5 310.5Q276 312 276.5 318.0Q277 324 275.5 326.5Q274 329 274.0 331.5Q274 334 273.5 335.0Q273 336 255.0 336.0Q237 336 240.0 333.0Q243 330 243.0 326.0Q243 322 241.0 320.5Q239 319 234.5 319.0Q230 319 228.0 321.0Q226 323 226.0 327.5Q226 332 227.0 333.5Q228 335 218.5 335.5Q209 336 207.5 333.0Q206 330 200.5 330.0Q195 330 194.5 333.0Q194 336 177.5 336.0Q161 336 162.5 334.5Q164 333 164.0 327.5Q164 322 165.5 320.5Q167 319 168.0 323.0Q169 327 173.5 326.5Q178 326 178.0 319.0Q178 312 176.5 308.5Q175 305 173.5 304.0Q172 303 176.0 300.0Q180 297 180.0 292.0Q180 287 179.0 286.0Q178 285 179.5 281.5Q181 278 183.0 277.0Q185 276 184.5 266.0Q184 256 187.5 256.0Q191 256 193.0 251.0Q195 246 195.0 240.5Q195 235 193.5 234.0Q192 233 188.0 232.5Q184 232 183.0 230.5Q182 229 182.0 223.5Q182 218 179.0 217.0Q176 216 176.0 214.0Q176 212 180.0 210.0Q184 208 185.5 203.0Q187 198 189.5 196.0Q192 194 207.5 194.5Q223 195 227.0 193.5Z"/></g>
+        <text x="220" y="327" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="14" letter-spacing="1" fill="#FFF8E8">SAMPANG</text>
+        <path d="M257 172V237" stroke="#22314F" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="257" cy="246" r="11" fill="#E8A92A" opacity=".35"><animate attributeName="r" values="8;18;8" dur="2.4s" repeatCount="indefinite"/></circle>
+        <circle cx="257" cy="246" r="7.5" fill="#E8A92A" stroke="#FFF8E8" stroke-width="3"/>
+        <text x="257" y="166" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="26" fill="#22314F" stroke="#FFFDF7" stroke-width="6" paint-order="stroke" stroke-linejoin="round">Robatal</text>
+      </svg>
+    </div>
+    <div class="stats">
+      <div class="stat card"><div class="big">VIII</div><div class="sm">Grade 8 · <span class="dw" data-gloss="&lt;b&gt;Fase D&lt;/b&gt; = Phase D of the Indonesian national curriculum (Grades 7–9).">Fase D</span></div></div>
+      <div class="stat card"><div class="big">13</div><div class="sm">students in my class</div></div>
+      <div class="stat card"><div class="big">80<small>min</small></div><div class="sm">one meeting · <span class="dw" data-gloss="&lt;b&gt;JP&lt;/b&gt; = jam pelajaran, a 40-minute lesson period. 2 JP = 80 minutes.">2 JP</span></div></div>
+    </div>
+    <div class="learn-card card">
+      <div class="label">My learners</div>
+      <div class="lrows">
+        <div class="lrow"><div class="ic g"><svg class="i"><use href="#i-layers"/></svg></div><b>Mixed reading levels</b><span>From beginning readers to fluent readers, in one room.</span></div>
+        <div class="lrow"><div class="ic y"><svg class="i"><use href="#i-lang"/></svg></div><b>Two home languages</b><span>Madurese and Indonesian at home; English is new for most.</span></div>
+        <div class="lrow"><div class="ic e"><svg class="i"><use href="#i-heart"/></svg></div><b>Some special needs</b><span>Some need support with reading, vision or attention.</span></div>
+        <div class="lrow"><div class="ic g"><svg class="i"><use href="#i-wheat"/></svg></div><b>Farming families</b><span>Rice fields and long dry seasons are part of daily life.</span></div>
+        <div class="lrow"><div class="ic b"><svg class="i"><use href="#i-device"/></svg></div><b>Shared devices</b><span>A computer lab and an interactive board; students work in pairs.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 2 · LESSON ============================== -->
+<section class="slide light" id="s-lesson" data-title="My lesson" data-label="2" data-steps="6" aria-label="My lesson">
+  <div class="hills" aria-hidden="true"><svg><use href="#hills-light"/></svg></div>
+  <header class="head">
+    <div class="kicker"><span class="num">2</span>My lesson<span class="sep"></span><span class="time">2 min</span></div>
+    <h2 class="h1">A local story students can walk into</h2>
+    <p class="lead">Narrative text · <em>The Secret of the Golden Harvest</em> · set in Robatal and in our own school library</p>
+  </header>
+  <div class="lesson-left">
+    <div class="objective">
+      <div class="label">Learning objective</div>
+      <p>By the end of this activity, students will be able to <b>analyze the characters, setting, and plot</b> of a narrative text by completing story-based missions in an educational adventure game.</p>
+      <div class="meta">
+        <span class="chip"><span class="dw" data-gloss="&lt;b&gt;CP&lt;/b&gt; = Capaian Pembelajaran, the national learning outcomes from Kemendikdasmen.">CP</span>&nbsp;Fase D · Reading–Viewing</span>
+        <span class="chip">Backward Design</span>
+        <span class="chip">Deep Learning</span>
+      </div>
+    </div>
+    <div class="tps">
+      <div class="tp card"><div class="n ic g"><svg class="i"><use href="#i-users"/></svg></div><div><b>Characters</b><span>traits, with evidence</span></div></div>
+      <div class="tp card"><div class="n ic y"><svg class="i"><use href="#i-pin"/></svg></div><div><b>Setting</b><span>place and time</span></div></div>
+      <div class="tp card"><div class="n ic e"><svg class="i"><use href="#i-route"/></svg></div><div><b>Plot</b><span>orientation → complication → resolution</span></div></div>
+      <div class="tp card"><div class="n ic b"><svg class="i"><use href="#i-bulb"/></svg></div><div><b>Inference</b><span>feelings, reasons, moral value</span></div></div>
+    </div>
+  </div>
+  <div class="lesson-right card">
+    <div class="tl-head"><span class="label">Main activities</span><span class="tot">1 meeting · 80 minutes</span></div>
+    <div class="tl-bar" id="tl-bar" role="tablist" aria-label="Lesson activities, 80 minutes"></div>
+    <div class="act-media" id="act-media"></div>
+    <div class="act-detail" id="act-detail" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============================ 3 · WHY AI =============================== -->
+<section class="slide light" id="s-ai" data-title="Why I used AI this way" data-label="3" data-steps="4" aria-label="Why I used AI this way">
+  <header class="head">
+    <div class="kicker"><span class="num">3</span>Why I used AI this way<span class="sep"></span><span class="time">2 min</span></div>
+    <h2 class="h1">AI drafts. I decide.</h2>
+  </header>
+  <div class="ai-grid">
+    <div>
+      <div class="col-title"><span class="label">My AI tools</span></div>
+      <div class="tools">
+        <div class="tool card"><div class="ic g"><svg class="i"><use href="#i-text"/></svg></div><div><b>Claude</b><span>lesson plan, leveled texts, scaffolds, game code and game text</span></div></div>
+        <div class="tool card"><div class="ic y"><svg class="i"><use href="#i-brush"/></svg></div><div><b>ChatGPT</b><span>illustrations and character portraits</span></div></div>
+        <div class="tool card"><div class="ic e"><svg class="i"><use href="#i-cube"/></svg></div><div><b>Meshy</b><span>3D models for the game world</span></div></div>
+        <div class="tool card"><div class="ic b"><svg class="i"><use href="#i-music"/></svg></div><div><b>Suno</b><span>background music</span></div></div>
+        <div class="tool card"><div class="ic g"><svg class="i"><use href="#i-film"/></svg></div><div><b>Google Flow</b><span>two short videos inside the game</span></div></div>
+      </div>
+      <div class="tools-note"><svg class="i"><use href="#i-volume"/></svg>Sound effects from Pixabay (not AI)</div>
+    </div>
+    <div>
+      <div class="col-title"><span class="label">My prompt → what I changed</span><span class="hint"><img src="assets/img/tangan_penunjuk.webp" alt="">click a card</span></div>
+      <div class="flips">
+        <button class="flip" data-flip="1" aria-label="Prompt 1">
+          <div class="in">
+            <div class="face front"><div class="tag"><span class="label">My prompt</span><span class="no">01</span></div><p class="q">“Act as an experienced Grade 8 English teacher in Indonesia. My students live in a farming village in Madura…”</p><div class="turn"><svg class="i"><use href="#i-replay"/></svg>See my change</div></div>
+            <div class="face back"><div class="tag"><span class="label">What I changed</span><span class="no">01</span></div><p class="a">I set the story in Robatal Village and our own school library, so students meet a familiar setting.</p></div>
+          </div>
+        </button>
+        <button class="flip" data-flip="2" aria-label="Prompt 2">
+          <div class="in">
+            <div class="face front"><div class="tag"><span class="label">My prompt</span><span class="no">02</span></div><p class="q">“Differentiate the reading text for three groups, scaffold the structure and implicit information…”</p><div class="turn"><svg class="i"><use href="#i-replay"/></svg>See my change</div></div>
+            <div class="face back"><div class="tag"><span class="label">What I changed</span><span class="no">02</span></div><p class="a">The AI reused a story from another game, so I asked for a new one: Nadia and the King Crow. I chose neutral names: Explorers, Trackers, Guardians.</p></div>
+          </div>
+        </button>
+        <button class="flip" data-flip="3" aria-label="Prompt 3">
+          <div class="in">
+            <div class="face front"><div class="tag"><span class="label">My prompt</span><span class="no">03</span></div><p class="q">“Add gamification: students are trapped in another world, make decisions and choose a difficulty level…”</p><div class="turn"><svg class="i"><use href="#i-replay"/></svg>See my change</div></div>
+            <div class="face back"><div class="tag"><span class="label">What I changed</span><span class="no">03</span></div><p class="a">I built the game myself with AI tools: the level is chosen once, a Teacher Time checkpoint follows Chapter 3, and it all fits in 40 minutes.</p></div>
+          </div>
+        </button>
+        <button class="flip" data-flip="4" aria-label="Prompt 4">
+          <div class="in">
+            <div class="face front"><div class="tag"><span class="label">My prompt</span><span class="no">04</span></div><p class="q">“Add one Mindful Learning check where students reflect on or self-assess their learning.”</p><div class="turn"><svg class="i"><use href="#i-replay"/></svg>See my change</div></div>
+            <div class="face back"><div class="tag"><span class="label">What I changed</span><span class="no">04</span></div><p class="a">I made the Mission Mirror private, on a folded card, and put it before the worksheet so I can support students right away.</p></div>
+          </div>
+        </button>
+      </div>
+    </div>
+    <div>
+      <div class="col-title"><span class="label">How it helps my students</span></div>
+      <div class="helps">
+        <div class="help card"><div class="ic g"><svg class="i"><use href="#i-home"/></svg></div><div><b>A story from home</b><span>Robatal, rice fields and our library make the text meaningful.</span></div></div>
+        <div class="help card"><div class="ic y"><svg class="i"><use href="#i-layers"/></svg></div><div><b>One objective, three ways in</b><span>Explorer, Tracker or Guardian: same story, different support.</span></div></div>
+        <div class="help card"><div class="ic e"><svg class="i"><use href="#i-star"/></svg></div><div><b>Joyful practice</b><span>Choices and challenges, with no timer and no game over.</span></div></div>
+        <div class="help card"><div class="ic b"><svg class="i"><use href="#i-lang"/></svg></div><div><b>Support built in</b><span>Indonesian help, read-aloud, larger text, calm mode.</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="rule">
+    <div class="ic"><svg class="i"><use href="#i-shield"/></svg></div>
+    <div class="txt"><b>My rule: no AI material reaches students before I read it fully and check it.</b>
+    <div class="checks">
+      <span><svg class="i"><use href="#i-check"/></svg>Facts &amp; curriculum</span>
+      <span><svg class="i"><use href="#i-check"/></svg>Cultural fit</span>
+      <span><svg class="i"><use href="#i-check"/></svg>Gender</span>
+      <span><svg class="i"><use href="#i-check"/></svg>Age</span>
+      <span><svg class="i"><use href="#i-check"/></svg>Fairness</span>
+      <span><svg class="i"><use href="#i-check"/></svg>Accessibility &amp; safety</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- =========================== 4 · ACTION PLAN =========================== -->
+<section class="slide" id="s-plan" data-title="My action plan" data-label="4" data-steps="4" aria-label="My action plan">
+  <header class="head">
+    <div class="kicker"><span class="num">4</span>My action plan<span class="sep"></span><span class="time">2 min</span></div>
+    <h2 class="h1">From problem to evidence</h2>
+  </header>
+  <div class="mountain">
+    <svg class="scene" viewBox="0 0 1920 420" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 420V300C220 250 420 210 640 200s420-60 640-120c140-38 260-70 340-75 80 6 180 60 300 100v315z" fill="#EADBB8" opacity=".75"/>
+      <path d="M0 420V350c260-40 520-50 800-60s560-70 760-150c110-44 220-50 360-10v290z" fill="#DDEFCB" opacity=".9"/>
+      <path d="M0 420v-40c300-20 640-20 960-30s660-40 960-90v160z" fill="#7CC14A" opacity=".35"/>
+      <path class="trail" d="M250 327C420 320 470 300 610 300S820 250 960 235s200-60 340-70 240-50 340-70"/>
+      <path class="trail-on" id="trail-on" d="M250 327C420 320 470 300 610 300S820 250 960 235s200-60 340-70 240-50 340-70"/>
+      <g fill="#FFFDF7" opacity=".9">
+        <path d="M300 92c0-14 12-25 27-25 8-13 26-17 39-8 12-6 28 0 31 14 13 1 22 10 22 20H300z"/>
+        <path d="M1040 70c0-11 9-19 21-19 6-10 20-13 30-6 9-5 21 0 24 11 10 1 17 8 17 15h-92z"/>
+        <path d="M1780 150c0-10 8-17 18-17 5-9 17-11 26-5 8-4 18 0 21 9 9 1 15 7 15 13h-80z"/>
+      </g>
+      <g fill="none" stroke="#22314F" stroke-width="3" stroke-linecap="round" opacity=".45">
+        <path d="M720 60q9-9 18 0q9-9 18 0"/><path d="M770 40q7-7 14 0q7-7 14 0"/><path d="M1420 30q8-8 16 0q8-8 16 0"/>
+      </g>
+    </svg>
+    <button class="node" data-i="0" style="left:250px;top:280px"><span class="dot"><svg class="i"><use href="#i-alert"/></svg></span><span class="nm">Problem</span></button>
+    <button class="node" data-i="1" style="left:610px;top:257px"><span class="dot"><svg class="i"><use href="#i-target"/></svg></span><span class="nm">Goal</span></button>
+    <button class="node" data-i="2" style="left:960px;top:201px"><span class="dot"><svg class="i"><use href="#i-sparkles"/></svg></span><span class="nm">AI strategy</span></button>
+    <button class="node" data-i="3" style="left:1300px;top:141px"><span class="dot"><svg class="i"><use href="#i-flag"/></svg></span><span class="nm">Implementation</span></button>
+    <button class="node" data-i="4" style="left:1640px;top:81px"><span class="dot"><svg class="i"><use href="#i-chart"/></svg></span><span class="nm">Evidence of success</span></button>
+  </div>
+  <div class="plan-detail card">
+    <div class="pd-text">
+      <div class="pd" data-i="0">
+        <div class="label">1 · Problem</div>
+        <h3>Thirteen students, one text cannot fit all</h3>
+        <ul>
+          <li><b>Mixed reading levels:</b> from beginning readers to fluent readers in one class.</li>
+          <li><b>English is a new language:</b> at home, students speak Madurese and Indonesian.</li>
+          <li><b>Hidden meaning is hard:</b> many can name the events, but not the feelings and reasons the writer does not state.</li>
+        </ul>
+      </div>
+      <div class="pd" data-i="1">
+        <div class="label">2 · Goal</div>
+        <h3>Every student analyzes the story, at their own level</h3>
+        <p>Characters, setting and plot, plus inference. <b>Success: at least 8 of 12 points (BSH or SB)</b> on the same Story Detective Worksheet. Groups give support only; any group can reach <span class="dw" data-gloss="&lt;b&gt;MB&lt;/b&gt; Mulai Berkembang = beginning to develop · &lt;b&gt;BSH&lt;/b&gt; Berkembang Sesuai Harapan = developing as expected · &lt;b&gt;SB&lt;/b&gt; Sangat Berkembang = highly developed.">MB, BSH or SB</span>.</p>
+      </div>
+      <div class="pd" data-i="2">
+        <div class="label">3 · AI strategy</div>
+        <h3>Human in the loop at every step</h3>
+        <ul>
+          <li><b>Design</b> with backward design and the 2025 English Subject Guidelines.</li>
+          <li><b>Differentiate</b>: three leveled texts, scaffolds and organizers.</li>
+          <li><b>Gamify</b>: an educational adventure game built with AI tools.</li>
+          <li><b>Check</b> every output with my Responsible AI table.</li>
+        </ul>
+      </div>
+      <div class="pd" data-i="3">
+        <div class="label">4 · Implementation</div>
+        <h3>One meeting, 80 minutes, one story</h3>
+        <p>Dry rice field → picture words → <b>40 minutes in the game</b> with a whole-class Teacher Time → Mission Mirror → worksheet → closing question.</p>
+        <p class="drag-note"><img src="assets/img/tangan_penunjuk.webp" alt="">Drag the photos or use the arrows</p>
+      </div>
+    </div>
+    <div class="plan-visual">
+      <div class="pv" data-i="0"><img class="cover" src="assets/img/kelas-lebar.jpg" alt="My classroom"><span class="cap">My class: a computer lab with an interactive board</span></div>
+      <div class="pv" data-i="1">
+        <div class="goal-gauge"><div>
+          <div class="g-big">8<small>/12</small></div>
+          <div class="g-sm">points = success criterion</div>
+          <div class="scale12" aria-hidden="true"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i><i></i><i></i><i></i></div>
+          <div class="scale12-l" style="margin:10px auto 0"><span>MB 4–7</span><span>BSH 8–9</span><span>SB 10–12</span></div>
+        </div></div>
+      </div>
+      <div class="pv" data-i="2">
+        <div class="flow4">
+          <div><span class="ic g"><svg class="i"><use href="#i-target"/></svg></span><b>Design</b><span>goal → evidence → activities</span></div>
+          <div><span class="ic y"><svg class="i"><use href="#i-layers"/></svg></span><b>Differentiate</b><span>3 texts: 140, 263, 325 words</span></div>
+          <div><span class="ic e"><svg class="i"><use href="#i-game"/></svg></span><b>Gamify</b><span>story choices, no game over</span></div>
+          <div><span class="ic b"><svg class="i"><use href="#i-shield"/></svg></span><b>Check</b><span>facts, culture, fairness</span></div>
+        </div>
+      </div>
+      <div class="pv pv-car" data-i="3">
+        <div class="car film" data-car data-autoplay="4000">
+          <div class="car-track">
+          <figure class="car-item wide"><div class="tri3"><figure><img src="assets/img/gim-tell-l1.webp" alt="Explorer retelling task"><span>Explorer</span></figure><figure><img src="assets/img/gim-tell-l2.webp" alt="Tracker retelling task"><span>Tracker</span></figure><figure><img src="assets/img/gim-tell-l3.webp" alt="Guardian retelling task"><span>Guardian</span></figure></div><figcaption><b>Same task, three levels</b>Tell the Village: pictures, a word bank, or guided sentences</figcaption></figure>
+          <figure class="car-item"><img src="assets/img/kelas-grouping.jpg" alt=""><figcaption><b>Grouping</b>Neutral level names on the board: Explorer, Tracker, Guardian</figcaption></figure>
+          <figure class="car-item"><img src="assets/img/kelas-pilih-level.jpg" alt=""><figcaption><b>Game start</b>Each student chooses a level once, like a difficulty setting</figcaption></figure>
+          <figure class="car-item"><img src="assets/img/kelas-pc.jpg" alt=""><figcaption><b>Shared devices</b>Two students share one computer</figcaption></figure>
+          <figure class="car-item"><img src="assets/img/kelas-raja-gagak.jpg" alt=""><figcaption><b>Chapter 3</b>A pair faces the King Crow at the interactive board</figcaption></figure>
+          <figure class="car-item"><img src="assets/img/kelas-teacher-time.jpg" alt=""><figcaption><b>Teacher Time</b>The game pauses the whole class after Chapter 3</figcaption></figure>
+          <figure class="car-item"><img src="assets/img/kelas-guru-depan.jpg" alt=""><figcaption><b>After the game</b>Whole-class reflection led by the teacher</figcaption></figure>
+          <figure class="car-item"><img src="assets/img/kelas-worksheet2.jpg" alt=""><figcaption><b>Worksheet</b>Every student writes the same worksheet alone</figcaption></figure>
+          </div>
+          <button class="car-btn car-prev" aria-label="Previous photo"><svg class="i"><use href="#i-left"/></svg></button>
+          <button class="car-btn car-next" aria-label="Next photo"><svg class="i"><use href="#i-right"/></svg></button>
+          <div class="car-dots"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="evwall" id="evwall" aria-label="Evidence of success">
+    <div class="ev-head">
+      <div><div class="label">5 · Evidence of success</div><h3>What the evidence shows</h3></div>
+      <div class="ev-crit"><b>Success = 8 or more of 12 points (BSH or SB) on the same worksheet</b><span>The worksheet is the main evidence. Game Teacher Notes, the Mission Mirror and my observation checklist support it.</span><span class="ev-result" id="ev-result"></span></div>
+    </div>
+    <div class="ev-grid">
+      <button class="ev" data-k="0"><img src="assets/img/bukti-tokoh.jpg" alt=""><span class="ev-tag t1">Indicator 1 · Characters</span><span class="ev-cap">“Now nothing can grow.” How does Bayu feel? The pair chose <b>sad</b>, with evidence.</span></button>
+      <button class="ev" data-k="1"><img src="assets/img/bukti-latar.jpg" alt=""><span class="ev-tag t2">Indicator 2 · Setting</span><span class="ev-cap">Guardian text: three phrases that tell <b>where</b>: Robatal, the rice field, the library.</span></button>
+      <button class="ev" data-k="2"><img src="assets/img/kelas-story-mountain.jpg" alt=""><span class="ev-tag t3">Indicator 3 · Plot</span><span class="ev-cap">Story Mountain: sorting events into <b>orientation, complication, resolution</b>.</span></button>
+      <button class="ev" data-k="3"><img src="assets/img/bukti-inferensi.jpg" alt=""><span class="ev-tag t4">Indicator 4 · Inference</span><span class="ev-cap">“The villagers spoke in low voices.” She points to: <b>worried and sad</b>.</span></button>
+      <button class="ev" data-k="4"><img src="assets/img/kelas-pilih-level.jpg" alt=""><span class="ev-tag tp">Every level</span><span class="ev-cap">Each student chose Explorer, Tracker or Guardian and played the <b>same story</b>.</span></button>
+      <button class="ev" data-k="5"><img src="assets/img/bukti-retelling.jpg" alt=""><span class="ev-tag tp">Retelling</span><span class="ev-cap">Explorer retelling: pictures put in order; <b>correct cards turn green</b>.</span></button>
+      <button class="ev" data-k="6"><img src="assets/img/kelas-worksheet.jpg" alt=""><span class="ev-tag tm">Main evidence</span><span class="ev-cap">Story Detective Worksheet: each student writes alone, <b>12-point rubric</b>.</span></button>
+      <button class="ev" data-k="7"><img src="assets/img/bukti-refleksi.jpg" alt=""><span class="ev-tag tp">Reflection</span><span class="ev-cap">Closing discussion: students <b>share their answers</b> with the class.</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5 · CLIP =============================== -->
+<section class="slide dark" id="s-clip" data-title="Short clip of my teaching video" data-label="5" data-steps="1" aria-label="Short clip of my teaching video">
+  <header class="head">
+    <div class="kicker"><span class="num">5</span>Short clip of my teaching video<span class="sep"></span><span class="time">1 min</span></div>
+    <h2 class="h1">Inside my lesson in 60 seconds</h2>
+  </header>
+  <div class="clip-foot">Full video<br><b>youtu.be/_WPCOh4ftIM</b></div>
+  <div class="chips-row" id="clip-chips"></div>
+  <div class="player" id="player">
+    <video id="clip" preload="auto" playsinline src="assets/video/klip-1-menit.mp4"></video>
+    <div class="poster"><img src="assets/img/kelas-whoswho.jpg" alt=""></div>
+    <button class="bigplay" id="bigplay" aria-label="Play the clip"><svg class="i"><use href="#i-play"/></svg></button>
+    <div class="ptitle">Play the clip<small>Highlights from my Grade VIII lesson</small></div>
+  </div>
+  <div class="pbar">
+    <button class="btn" id="clip-toggle" aria-label="Play or pause"><svg class="i"><use href="#i-play"/></svg></button>
+    <div class="track" id="clip-track" aria-label="Clip position"><div class="rail"></div><div class="fill"></div></div>
+    <span class="time" id="clip-time">0:00 / 1:00</span>
+    <button class="btn" id="clip-mute" aria-label="Mute or unmute"><svg class="i"><use href="#i-volume"/></svg></button>
+  </div>
+</section>
+
+<!-- =========================== 6 · REFLECTION ============================ -->
+<section class="slide light" id="s-reflect" data-title="Reflection" data-label="6" data-steps="2" aria-label="Reflection">
+  <div class="hills" aria-hidden="true"><svg><use href="#hills-light"/></svg></div>
+  <header class="head">
+    <div class="kicker"><span class="num">6</span>Reflection<span class="sep"></span><span class="time">1–2 min</span></div>
+    <h2 class="h1">Looking back, looking forward</h2>
+  </header>
+  <div class="refl">
+    <div class="rcard card ok">
+      <div class="top"><div class="ic"><svg class="i"><use href="#i-check"/></svg></div><h3>What worked</h3></div>
+      <ul>
+        <li><b>Active reading</b><span>Students walked inside the story, made choices and found evidence.</span></li>
+        <li><b>Support without labels</b><span>Three levels, one objective, one worksheet for all.</span></li>
+        <li><b>Home language as a bridge</b><span>Madurese and Indonesian first, then English.</span></li>
+      </ul>
+      <div class="refl-badge" id="refl-result"></div>
+    </div>
+    <div class="rcard card ch" data-show="1">
+      <div class="top"><div class="ic"><svg class="i"><use href="#i-replay"/></svg></div><h3>What I would change</h3></div>
+      <ul>
+        <li><b>More time to retell</b><span>Tell the Village needs more than a few minutes.</span></li>
+        <li><b>An oral option</b><span>Students not ready to write can retell aloud.</span></li>
+        <li><b>Fair device time</b><span>A rotation so every pair gets hands-on time.</span></li>
+      </ul>
+    </div>
+    <div class="rcard nx" data-show="2">
+      <div class="top"><div class="ic"><svg class="i"><use href="#i-right"/></svg></div><h3>My next step</h3></div>
+      <ul>
+        <li><b>Support the student at MB</b><span>Extra help in a follow-up retelling lesson.</span></li>
+        <li><b>Share with colleagues</b><span>The game and lesson plan go to my <span class="dw" data-gloss="&lt;b&gt;MGMP&lt;/b&gt; = Musyawarah Guru Mata Pelajaran, the local subject teachers' working group.">MGMP</span>.</span></li>
+        <li><b>Reuse the workflow</b><span>A new text type, with the same human-in-the-loop checks.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="moral">
+    <img src="assets/img/por_raja_gagak_lega.webp" alt="The King Crow, relieved">
+    <p>A story about Robatal reminded my students, and me: <span>listen before you judge, and share fairly.</span></p>
+  </div>
+</section>
+
+<!-- ============================== PENUTUP ================================ -->
+<section class="slide dark" id="s-end" data-title="Thank you" data-label="Q&amp;A" aria-label="Thank you">
+  <div class="grains" aria-hidden="true"></div>
+  <div class="end-wrap">
+    <div class="kicker"><svg class="i" style="font-size:26px"><use href="#i-wheat"/></svg>Questions &amp; answers</div>
+    <h2 class="end-title">Thank you<span>Terima kasih</span></h2>
+    <p class="end-q">I would love to hear your questions.</p>
+    <div class="end-links">
+      <div class="end-link"><span class="ic"><svg class="i"><use href="#i-game"/></svg></span><div><small>Play the game</small><b>storybook.klikajar.com</b></div></div>
+      <div class="end-link"><span class="ic"><svg class="i"><use href="#i-video"/></svg></span><div><small>Full teaching video</small><b>youtu.be/_WPCOh4ftIM</b></div></div>
+      <div class="end-link"><span class="ic"><svg class="i"><use href="#i-cv"/></svg></span><div><small>About me · my CV</small><b>yukmain.id/cv</b></div></div>
+    </div>
+    <div class="end-actions">
+      <button class="btn-gold" id="btn-play-game"><svg class="i"><use href="#i-game"/></svg>Play the game live</button>
+      <button class="btn-ghost" id="btn-restart"><svg class="i"><use href="#i-home"/></svg>Back to start</button>
+    </div>
+  </div>
+  <div class="end-art" aria-hidden="true">
+    <div class="ill i1"><img src="assets/img/ilu_p02b.webp" alt=""></div>
+    <div class="ill i2"><img src="assets/img/ilu_b4_04.webp" alt=""></div>
+  </div>
+  <div class="end-foot">Jamaluddin · UPTD SMPN 2 Robatal, Sampang, Madura · MITRA</div>
+</section>
+
+</main>
+</div>
+
+<!-- ============================ antarmuka ============================ -->
+<div id="progress"></div>
+<div id="timer-pill" aria-live="off"></div>
+<nav id="hud" aria-label="Presentation controls">
+  <button class="tb" id="btn-prev" aria-label="Previous (←)"><svg class="i"><use href="#i-left"/></svg></button>
+  <div class="dots" id="dots"></div>
+  <button class="tb" id="btn-next" aria-label="Next (→)"><svg class="i"><use href="#i-right"/></svg></button>
+  <span class="sep"></span>
+  <span class="count" id="count">1/8</span>
+  <button class="tb" id="btn-ov" aria-label="All slides (O)"><svg class="i"><use href="#i-grid"/></svg></button>
+  <button class="tb" id="btn-sp" aria-label="Speaker view (S)"><svg class="i"><use href="#i-monitor"/></svg></button>
+  <button class="tb" id="btn-game" aria-label="Play the game (G)"><svg class="i"><use href="#i-game"/></svg></button>
+  <button class="tb" id="btn-fs" aria-label="Full screen (F)"><svg class="i"><use href="#i-expand"/></svg></button>
+  <button class="tb" id="btn-help" aria-label="Keyboard help (?)"><svg class="i"><use href="#i-help"/></svg></button>
+</nav>
+
+<div id="overview" role="dialog" aria-label="All slides"><h2>All slides <small>Click a slide · Esc to close</small></h2><div class="grid"></div></div>
+
+<div id="game" role="dialog" aria-label="Lost in the Storybook World">
+  <div class="bar"><b>Lost in the Storybook World</b><span class="src" id="game-src"></span><button id="game-close"><svg class="i"><use href="#i-x"/></svg>Back to the slides</button></div>
+</div>
+
+<div id="help" role="dialog" aria-label="Petunjuk tombol">
+  <div class="box">
+    <h2>Petunjuk tombol</h2>
+    <table>
+      <tr><td>Maju / mundur</td><td><span class="k">→</span><span class="k">Spasi</span><span class="k">PgDn</span> maju · <span class="k">←</span><span class="k">PgUp</span> mundur (clicker presentasi juga bisa)</td></tr>
+      <tr><td>Lompat ke slide</td><td><span class="k">0</span> sampul · <span class="k">1</span>–<span class="k">6</span> slide 1–6 · <span class="k">7</span> penutup · <span class="k">Home</span> <span class="k">End</span></td></tr>
+      <tr><td>Semua slide</td><td><span class="k">O</span> atau <span class="k">Esc</span></td></tr>
+      <tr><td>Tampilan pembicara</td><td><span class="k">S</span> membuka jendela catatan + pengatur waktu (bagikan jendela slide saja di Zoom)</td></tr>
+      <tr><td>Layar penuh</td><td><span class="k">F</span></td></tr>
+      <tr><td>Video klip</td><td>Di slide 5, tekan <span class="k">→</span> sekali untuk memutar, sekali lagi untuk lanjut · <span class="k">K</span> putar/jeda</td></tr>
+      <tr><td>Gim langsung</td><td><span class="k">G</span> membuka gim di atas slide</td></tr>
+      <tr><td>Lainnya</td><td><span class="k">T</span> timer di pojok · <span class="k">B</span> layar gelap sejenak · <span class="k">R</span> mulai ulang timer · <span class="k">C</span> kurangi animasi</td></tr>
+    </table>
+  </div>
+</div>
+
+<div id="lightbox" role="dialog" aria-label="Photo">
+  <button class="lb-close" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button>
+  <button class="lb-nav lb-prev" aria-label="Previous"><svg class="i"><use href="#i-left"/></svg></button>
+  <figure><img alt=""><figcaption class="lb-cap"></figcaption></figure>
+  <button class="lb-nav lb-next" aria-label="Next"><svg class="i"><use href="#i-right"/></svg></button>
+</div>
+
+<div id="rotate">Putar perangkat ke posisi mendatar untuk melihat presentasi.<br>Please rotate your device.</div>
+
+<!-- tampilan pembicara (aktif dengan ?speaker) -->
+<div id="sp-top">
+  <div class="blk"><span class="lbl">Total</span><span class="tclock" id="sp-total">0:00</span></div>
+  <div class="blk"><span class="lbl">This slide</span><span class="tclock" id="sp-slide">0:00</span></div>
+  <div class="blk"><span class="lbl">Clock</span><span class="tclock" id="sp-clock">--:--</span></div>
+  <div class="nav"><button id="sp-reset">Reset timer</button><button id="sp-prev">← Back</button><button id="sp-next-btn">Next →</button></div>
+</div>
+<aside id="sp">
+  <div class="ttl" id="sp-title"></div>
+  <div><div class="lbl" style="font:600 13px/1.2 var(--body);color:rgba(255,248,232,.6);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Next</div><div id="sp-next"></div></div>
+  <div id="sp-notes"></div>
+  <div id="sp-bar"><span id="sp-target">Target</span><div class="meter"><i id="sp-meter"></i></div><span id="sp-plan"></span></div>
+</aside>
+
+<script src="js/catatan.js"></script>
+<script src="js/klip-data.js"></script>
+<script src="js/narasi-klip.js"></script>
+<script src="js/hasil.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>

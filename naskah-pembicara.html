@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Naskah Pembicara · MITRA Final Presentation</title>
+<style>
+  @font-face { font-family: 'Archivo'; src: url('assets/fonts/archivo-latin.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: 'Atkinson'; src: url('assets/fonts/atkinson-hyperlegible-next.woff2') format('woff2'); font-weight: 200 800; }
+  :root { --ink: #22314F; --ink-2: #4A5875; --paper: #FBF3E1; --gold: #E8A92A; --gold-deep: #8E6210; --green: #1F6B4A; --line: rgba(34,49,79,.15); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e2d0; color: var(--ink); font: 400 15.5px/1.55 'Atkinson', 'Segoe UI', sans-serif; }
+  .page { max-width: 820px; margin: 28px auto; background: #fffdf7; padding: 48px 56px; border-radius: 12px; box-shadow: 0 10px 30px rgba(34,49,79,.12); }
+  h1, h2, h3 { font-family: 'Archivo', 'Segoe UI', sans-serif; letter-spacing: -.01em; margin: 0; }
+  h1 { font-size: 30px; line-height: 1.1; }
+  .kick { font: 760 12px/1 'Archivo'; font-stretch: 115%; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-deep); }
+  .sub { margin-top: 8px; color: var(--ink-2); }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 14.5px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font: 700 12.5px/1.2 'Archivo'; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); }
+  td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; }
+  .slide { margin-top: 30px; padding-top: 22px; border-top: 2px solid var(--ink); break-inside: avoid-page; }
+  .slide .top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .slide h2 { font-size: 22px; }
+  .slide .t { font: 700 13px/1 'Archivo'; color: var(--green); white-space: nowrap; }
+  .slide p { margin: 10px 0 0; font-size: 16.5px; line-height: 1.6; }
+  .cue { display: inline-block; padding: 1px 8px; margin-right: 6px; border-radius: 5px; background: var(--gold); color: #153A2D; font: 800 11px/1.7 'Archivo'; letter-spacing: .06em; text-transform: uppercase; vertical-align: 2px; }
+  .cek { margin-top: 12px; padding: 9px 13px; border-left: 4px solid #C0552F; background: #fbeee8; font-size: 14px; color: #6b2c17; }
+  .box { margin-top: 26px; padding: 16px 20px; border-radius: 10px; background: var(--paper); }
+  .box h3 { font-size: 16px; }
+  .box ul { margin: 8px 0 0; padding-left: 20px; }
+  .box li { margin: 4px 0; }
+  .qa { margin-top: 12px; }
+  .qa b { display: block; font-family: 'Archivo'; }
+  .qa span { display: block; margin-top: 3px; color: var(--ink-2); }
+  .words { color: var(--ink-2); font-size: 12.5px; }
+  table.narasi { margin-top: 12px; font-size: 14.5px; }
+  table.narasi td b { font-weight: 600; color: var(--ink); }
+  table.narasi td:first-child { width: 80px; color: var(--green); font-weight: 700; }
+  @media print {
+    body { background: #fff; font-size: 13.5px; }
+    .page { margin: 0; padding: 0; box-shadow: none; max-width: none; border-radius: 0; }
+    @page { size: A4; margin: 16mm 16mm 18mm; }
+    .noprint { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="kick">MITRA · Final presentation · Naskah pembicara</div>
+  <h1 style="margin-top:10px">The Secret of the Golden Harvest</h1>
+  <div class="sub">Jamaluddin · UPTD SMPN 2 Robatal · durasi 10 menit. Naskah berbahasa Inggris, dibaca santai (±115 kata per menit).
+    Teks <span class="cue">tanda</span> = tekan → atau klik pada saat itu. Kotak merah = hal yang perlu Bapak cek dulu.</div>
+
+  <table id="plan">
+    <thead><tr><th>#</th><th>Slide</th><th class="r">Target</th><th class="r">Mulai</th><th class="r">Kata</th></tr></thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="box">
+    <h3>Sebelum tampil (Zoom)</h3>
+    <ul>
+      <li>Buka <b>index.html</b> dengan Chrome atau Edge, tekan <b>F</b> untuk layar penuh. Tekan <b>S</b> untuk jendela pembicara (naskah + timer).</li>
+      <li>Di Zoom: <b>Share Screen</b>, pilih jendela slide saja, centang <b>Share sound</b> dan <b>Optimize for video clip</b> agar klip terdengar.</li>
+      <li>Coba sekali klip di slide 5 (tekan → untuk memutar). Atur volume laptop sebelum mulai.</li>
+      <li>Clicker presentasi bisa dipakai (PageDown/PageUp). Tekan <b>?</b> untuk daftar tombol.</li>
+      <li>Bila ada pertanyaan tentang gim: slide terakhir, tombol <b>Play the game live</b> (atau tekan <b>G</b>).</li>
+    </ul>
+  </div>
+
+  <div id="slides"></div>
+
+  <div class="box" style="margin-top:34px">
+    <h3>Persiapan tanya-jawab (draf jawaban singkat, sesuaikan)</h3>
+    <div class="qa"><b>How did you make sure the AI content was correct and suitable?</b><span>I read every output fully and checked it with my Responsible AI table: facts and curriculum, cultural fit, gender, age, fairness and accessibility. For example, I replaced a story the AI reused from another game, and my students wrote the Madurese words themselves.</span></div>
+    <div class="qa"><b>How is the assessment fair if students read different texts?</b><span>Groups only change the support. Everyone does the same Story Detective Worksheet with the same 12-point rubric, so a student from any group can reach MB, BSH or SB.</span></div>
+    <div class="qa"><b>What if there is no internet or not enough devices?</b><span>The game works offline from a folder on the school laptops, and students play in pairs or small groups. The printed leveled texts and organizers are a backup.</span></div>
+    <div class="qa"><b>How do students with special needs take part?</b><span>The game has read-aloud, larger text, a dyslexia-friendly font, high contrast and calm mode. On paper: enlarged copies, a reading ruler and oral answers.</span></div>
+    <div class="qa"><b>Why choose the level once instead of changing it automatically?</b><span>It keeps the story stable and avoids labels during play. I recommend a level from the initial check, and I can change it in the Teacher Corner for a new game.</span></div>
+    <div class="qa"><b>Could other teachers use this?</b><span>Yes. The game is online at storybook.klikajar.com and works offline. The same workflow (my objective first, AI drafts, my checks) can be used for other text types.</span></div>
+  </div>
+</div>
+
+<script src="js/catatan.js"></script>
+<script src="js/klip-data.js"></script>
+<script src="js/narasi-klip.js"></script>
+<script>
+  (function () {
+    var urut = [['s-cover', '—', 'Cover'], ['s-about', '1', 'About me and my class'], ['s-lesson', '2', 'My lesson'], ['s-ai', '3', 'Why I used AI this way'],
+                ['s-plan', '4', 'My action plan'], ['s-clip', '5', 'Short clip of my teaching video'], ['s-reflect', '6', 'Reflection'], ['s-end', '—', 'Thank you / Q&A']];
+    var C = window.CATATAN || {};
+    function fmt(s) { return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+    function narasiKlip() {
+      var K = window.KLIP || { segmen: [] }, N = window.NARASI_KLIP || [];
+      return '<table class="narasi"><thead><tr><th>Waktu klip</th><th>Adegan</th><th>Bacakan (narasi langsung)</th></tr></thead><tbody>' +
+        K.segmen.map(function (g, k) { return '<tr><td class="r">' + fmt(Math.round(g.t)) + '</td><td>' + g.kicker + '</td><td><b>' + (N[k] || '') + '</b></td></tr>'; }).join('') +
+        '</tbody></table>';
+    }
+    function kata(arr) { return arr.join(' ').replace(/\{[^}]+\}|\[[^\]]+\]|\([^)]*\)/g, ' ').split(/\s+/).filter(Boolean).length; }
+    var t = 0, tb = '', html = '', totalKata = 0;
+    urut.forEach(function (u) {
+      var c = C[u[0]] || { target: 0, say: [] };
+      var k = kata(c.say || []) + (u[0] === 's-clip' ? kata(window.NARASI_KLIP || []) : 0);
+      totalKata += k;
+      tb += '<tr><td>' + u[1] + '</td><td>' + u[2] + '</td><td class="r">' + fmt(c.target) + '</td><td class="r">' + fmt(t) + '</td><td class="r">' + k + '</td></tr>';
+      html += '<section class="slide"><div class="top"><h2>' + (u[1] !== '—' ? u[1] + ' · ' : '') + u[2] + '</h2><span class="t">' + fmt(t) + ' – ' + fmt(t + c.target) + ' · ' + fmt(c.target) + '</span></div>' +
+        (c.say || []).map(function (p) { return '<p>' + p.replace(/^\{([^}]+)\}\s*/, '<span class="cue">$1</span>') + '</p>'; }).join('') +
+        (u[0] === 's-clip' ? narasiKlip() : '') +
+        (c.cek ? '<div class="cek"><b>Cek:</b> ' + c.cek + '</div>' : '') + '</section>';
+      t += c.target;
+    });
+    tb += '<tr><td></td><td><b>Total</b></td><td class="r"><b>' + fmt(t) + '</b></td><td class="r"></td><td class="r"><b>' + totalKata + '</b></td></tr>';
+    document.querySelector('#plan tbody').innerHTML = tb;
+    document.getElementById('slides').innerHTML = html;
+  })();
+</script>
+</body>
+</html>

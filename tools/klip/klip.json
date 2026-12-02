@@ -1,0 +1,52 @@
+{
+  "_catatan": "Data klip 1 menit. Sumber utama = video TANPA narator. Segmen dengan 'src' diambil dari berkas lain (cuplikan dunia 3D gim di tools/klip/gim/, dibuat dengan tools/klip/rekam-gim.js) dan tidak bersuara; musik gim dinaikkan ke 'musikGimDb'. Segmen video digeser ke jeda suara terdekat. 'suara': 'jelas' = suara asli ditonjolkan ke 'suaraJelasDb' (murid berbicara bahasa Inggris, tawa) dan musik turun ke 'musikJelasDb'; 'latar' = suara kelas pelan ('suaraLatarDb') agar guru menarasikan langsung. Durasi segmen terakhir dan kartu penutup dihitung otomatis agar total tepat 'total' detik. Narasi guru ada di js/narasi-klip.js (satu baris per segmen + kartu penutup). 'snap': 0 = titik potong tidak digeser (dipakai pada pergantian kamera). 'bab' = penanda bab di pemutar slide 5.",
+  "sumber": "../../../Action Plan Video MITRA - Jamaluddin (Tanpa Narator).mp4",
+  "musik": "../../../assets/audio/bgm_judul.mp3",
+  "suaraAsli": true,
+  "suaraLatarDb": -32,
+  "suaraJelasDb": -20,
+  "pakaiMusik": true,
+  "musikLatarDb": -36,
+  "musikJelasDb": -44,
+  "musikGimDb": -27,
+  "loudness": -21,
+  "hasil": "../../assets/video/klip-1-menit.mp4",
+  "total": 60.0,
+  "transisi": 0.4,
+  "snap": 0.5,
+  "dataBab": "../../js/klip-data.js",
+  "segmen": [
+    {"id": "s01", "in": 2.68, "out": 8.1, "suara": "jelas", "kicker": "Opening · students speak", "teks": "Grade VIII · UPTD SMPN 2 Robatal, Sampang, Madura", "bab": "Opening"},
+    {"id": "s02", "in": 55.0, "out": 61.0, "suara": "jelas", "kicker": "Apperception · students answer", "teks": "“What happens to farmers when there is no rain?”"},
+    {"id": "s03", "in": 218.64, "out": 223.4, "suara": "latar", "kicker": "Game start", "teks": "Each student picks a level once: Explorer, Tracker, Guardian", "bab": "Game start"},
+    {"id": "g1", "src": "gim/perpus.mp4", "in": 0.3, "out": 4.3, "kicker": "Inside the game · Prologue", "teks": "The story begins in our own school library", "bab": "Game world"},
+    {"id": "g2", "src": "gim/tinta.mp4", "in": 0.3, "out": 3.9, "kicker": "Inside the game", "teks": "Reading a page brings the pencil world to life"},
+    {"id": "s04", "in": 299.0, "out": 305.8, "suara": "jelas", "kicker": "Reading aloud in English", "teks": "Students read the story page and tap dotted words", "bab": "Reading"},
+    {"id": "g3", "src": "gim/desa.mp4", "in": 0.2, "out": 3.3, "kicker": "Inside the game · Chapter 1", "teks": "Walking through the village of the story"},
+    {"id": "s05", "in": 345.06, "out": 350.4, "suara": "latar", "kicker": "Chapter 1 · Characters", "teks": "Who's Who? Traits, with evidence"},
+    {"id": "g4", "src": "gim/raja.mp4", "in": 0.2, "out": 4.0, "kicker": "Inside the game · Chapter 3", "teks": "The King Crow at the tallest tree"},
+    {"id": "s06", "in": 427.42, "out": 431.6, "suara": "latar", "kicker": "Teacher Time", "teks": "The game pauses the whole class for the teacher", "bab": "Teacher Time"},
+    {"id": "s07", "in": 496.38, "out": 499.6, "suara": "latar", "kicker": "Story Detective Worksheet", "teks": "The same worksheet and rubric for every level", "bab": "Worksheet"},
+    {"id": "s08", "in": 573.75, "out": 577.1, "snap": 0, "suara": "latar", "kicker": "Joyful learning", "teks": "Smiles during the closing discussion", "bab": "Closing"},
+    {"id": "s08b", "in": 600.45, "out": 602.7, "snap": 0, "suara": "jelas", "kicker": "Joyful learning", "teks": "Laughter while sharing ideas"},
+    {"id": "s09", "in": 608.0, "out": 613.6, "suara": "jelas", "kicker": "Students answer in English", "teks": "Is the King Crow really a bad character?"}
+  ],
+  "penutup": {
+    "kicker": "MITRA · Teaching demo highlights",
+    "judul": "The Secret of the Golden Harvest",
+    "sub": "Narrative text · Grade VIII · Fase D",
+    "tautan": [
+      {
+        "ikon": "video",
+        "label": "Full lesson video",
+        "url": "youtu.be/_WPCOh4ftIM"
+      },
+      {
+        "ikon": "gim",
+        "label": "Play the game",
+        "url": "storybook.klikajar.com"
+      }
+    ],
+    "kaki": "Jamaluddin · English teacher · UPTD SMPN 2 Robatal, Sampang, Madura"
+  }
+}
