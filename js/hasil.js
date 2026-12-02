@@ -4,7 +4,7 @@
 window.HASIL = {
   jumlahMurid: 13,
   MB: 1,    // skor 4–7
-  BSH: 8,   // skor 8–9
-  SB: 4,    // skor 10–12
+  BSH: 10,  // skor 8–9
+  SB: 2,    // skor 10–12
   catatan: ''  // opsional, bahasa Inggris, mis. 'Average score: 9.2 / 12'
 };

@@ -57,9 +57,9 @@ window.CATATAN = {
       '{IMPLEMENTATION} I implemented it in one meeting of eighty minutes. The same retelling task looks different for Explorers, Trackers and Guardians. Students chose their level once, shared devices in pairs, and the whole class paused together at Teacher Time.',
       '{EVIDENCE} And here is the evidence from my class. For characters, a pair chose "sad" for Bayu, and the game confirmed it with the story evidence. For setting, a Guardian found the three phrases that tell where. For plot, students built the Story Mountain. For inference, a student saw that the villagers were worried and sad.',
       'Every student chose a level, retold the story, wrote the same worksheet, and shared answers at the end. My main evidence is that worksheet, scored with one twelve-point rubric for everyone.',
-      'The result: twelve of thirteen students reached the success criterion. Four students reached SB, eight reached BSH, and one student is still at MB. That student gets extra support in the follow-up retelling lesson.'
+      'The result: twelve of thirteen students reached the success criterion. Two students reached SB, ten reached BSH, and one student is still at MB. That student gets extra support in the follow-up retelling lesson.'
     ],
-    cek: 'Hasil (MB 1, BSH 8, SB 4) diambil dari js/hasil.js. Kalimat "That student gets extra support in the follow-up retelling lesson" adalah usulan; ganti bila tindak lanjut Bapak untuk murid MB berbeda. Di langkah Evidence, klik foto untuk memperbesar (← → pindah foto, Esc tutup).'
+    cek: 'Hasil (MB 1, BSH 10, SB 2) diambil dari js/hasil.js. Kalimat "That student gets extra support in the follow-up retelling lesson" adalah usulan; ganti bila tindak lanjut Bapak untuk murid MB berbeda. Di langkah Evidence, klik foto untuk memperbesar (← → pindah foto, Esc tutup).'
   },
   's-clip': {
     target: 75,
