@@ -3,6 +3,12 @@
 Presentasi interaktif 10 menit untuk *Final Presentation* program **Microcredential Institute for Teaching Readiness with AI (MITRA)**.
 Mengikuti *suggested outline*: 1 About me and my class · 2 My lesson · 3 Why I used AI this way · 4 My action plan · 5 Short clip · 6 Reflection, ditambah sampul dan layar tanya-jawab.
 
+## Versi online
+- Alamat: **https://yukmain.id/presentasi-mitra/** (repo: https://github.com/tretanjamal/presentasi-mitra).
+- Repo `tretanjamal/yukmain` menyalin repo ini ke folder `/presentasi-mitra/` setiap kali yukmain terbit: otomatis setiap hari pukul 03.00 WIB, atau segera lewat GitHub → repo yukmain → Actions → "Terbitkan Yuk Main" → Run workflow.
+- Setelah mengubah presentasi: commit dan push folder ini ke GitHub, lalu jalankan workflow di atas (atau tunggu pukul 03.00 WIB).
+- Halaman diberi tanda `noindex` agar tidak muncul di mesin pencari; tautannya tetap bisa dibuka siapa pun yang menerimanya.
+
 ## Isi folder
 
 | Berkas | Fungsi |
