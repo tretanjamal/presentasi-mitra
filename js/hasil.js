@@ -6,5 +6,5 @@ window.HASIL = {
   MB: 1,    // skor 4–7
   BSH: 10,  // skor 8–9
   SB: 2,    // skor 10–12
-  catatan: ''  // opsional, bahasa Inggris, mis. 'Average score: 9.2 / 12'
+  catatan: 'Class average: 8.3 / 12.'  // opsional, bahasa Inggris, mis. 'Average score: 9.2 / 12'
 };

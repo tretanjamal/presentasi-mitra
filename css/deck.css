@@ -385,6 +385,11 @@ em { font-style: normal; color: var(--green); font-weight: 700; }
 .ev-tag.t4 { background: #DCE3F0; color: var(--ink); }
 .ev-tag.tp { background: var(--paper-2); color: var(--ink-2); }
 .ev-tag.tm { background: var(--green); color: var(--cream); }
+.ev.doc { box-shadow: 0 0 0 3px var(--gold), var(--shadow-card); }
+.ev.doc img { object-fit: contain; background: #fff; }
+.ev .zoom { position: absolute; right: 10px; top: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px;
+            background: rgba(12, 35, 27, .82); color: var(--cream); font: 650 13px/1 var(--display); }
+.ev .zoom svg.i { font-size: 14px; }
 .ev-cap { margin: 7px 14px 13px; font: 500 16.5px/1.32 var(--body); color: var(--ink-2); }
 .ev-cap b { color: var(--ink); }
 
