@@ -83,8 +83,8 @@ window.CATATAN = {
   's-end': {
     target: 15,
     say: [
-      'Thank you very much. Terima kasih. The game is online at storybook.klikajar.com, and you can find my CV at yukmain.id/cv. I am happy to answer your questions.'
+      'Thank you very much. Mator sakalangkong. This presentation and the game are online at the links on the screen. You can also find my CV, my other learning games at yukmain.id, and the work of the Sampang teachers I trained at yukmain.id/taneyan. I am happy to answer your questions.'
     ],
-    cek: 'Tombol "Play the game live" membuka gim di atas slide bila ada pertanyaan tentang gim.'
+    cek: '"Mator Sakalangkong" = terima kasih dalam bahasa Madura. Tautan di slide ini bisa diklik dan terbuka di tab baru. Tombol "Play the game live" membuka gim di atas slide bila ada pertanyaan tentang gim.'
   }
 };

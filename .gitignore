@@ -5,3 +5,5 @@ tools/klip/out/
 LANJUTAN.md
 __pycache__/
 *.baru.mp4
+# paket unggah LMS (dibuat ulang dengan tools/lms/)
+untuk-lms/

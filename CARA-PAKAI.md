@@ -57,6 +57,20 @@ Bilah kontrol di bawah muncul hanya saat tetikus didekatkan ke tepi bawah layar.
 - Saat klip diputar, jendela pembicara menampilkan **narasi per adegan** dan menyorot baris yang sedang berjalan, lengkap dengan hitungan mundur ke baris berikutnya. Ubah kalimatnya di `js/narasi-klip.js`.
 - Membuat ulang klip (misal ingin hanya musik): ubah `tools/klip/klip.json` (`"suaraAsli": false`), lalu dari folder ini jalankan `python -I tools/klip/buat-klip.py`.
 
+## Paket untuk LMS
+Folder `untuk-lms/` berisi versi yang bisa diunggah ke LMS tanpa zip. Folder ini tidak ikut repo GitHub.
+- `MITRA-Jamaluddin-Final-Presentation.pdf`: berkas utama, 16 halaman 16:9 dengan tautan yang bisa diklik.
+- `MITRA-Jamaluddin-Short-Clip.mp4`: klip 1 menit versi ringan (720p).
+- `MITRA-Jamaluddin-Final-Presentation.pptx`: gambar slide, naskah di catatan pembicara, dan klip tertanam di slide 14.
+- `Teks-untuk-LMS.txt`: judul, deskripsi, dan tautan untuk ditempel di kolom deskripsi LMS.
+
+Ajakan yang hanya berlaku di versi interaktif ("Press to begin", "click a card", "Click to enlarge") disembunyikan, dan sampul diberi alamat versi interaktif. Keenam tautan di slide penutup bisa diklik, baik di PDF maupun di PPTX. Penyesuaian ini hanya ada di tangkapan; `index.html` tidak diubah untuk itu.
+
+Membuat ulang setelah slide diubah:
+1. Bila klip juga berubah, hapus `untuk-lms/MITRA-Jamaluddin-Short-Clip.mp4` terlebih dahulu.
+2. Dari folder gim, jalankan `tools\uji-ringan.cmd presentasi-mitra\tools\lms\tangkap-lms.js <folder-sementara>`.
+3. Dari folder ini, jalankan `python -I tools/lms/buat-lms.py <folder-sementara>`.
+
 ## Bukti keberhasilan dan skor
 Dinding bukti di slide 4 memakai foto nyata dari video Bapak, tanpa angka karangan. Bila Bapak punya skor Story Detective Worksheet, buka `js/hasil.js` dan isi jumlah murid per kategori, misalnya `MB: 3, BSH: 6, SB: 4`. Kalimat "Result: x of 13 students reached BSH or SB" lalu muncul otomatis di kotak hijau dinding bukti.
 

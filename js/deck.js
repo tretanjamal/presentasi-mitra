@@ -141,7 +141,7 @@
     if (black.classList.contains('is-on') && k !== 'b' && k !== 'B' && k !== '.') { black.classList.remove('is-on'); }
     switch (k) {
       case 'ArrowRight': case 'PageDown': case ' ': case 'Enter': case 'ArrowDown':
-        if (k === 'Enter' && e.target && e.target.closest && e.target.closest('button, .dw')) return;
+        if (k === 'Enter' && e.target && e.target.closest && e.target.closest('button, a, .dw')) return;
         if (k === ' ' && e.target && e.target.closest && e.target.closest('button')) { e.preventDefault(); }
         e.preventDefault(); next(); break;
       case 'ArrowLeft': case 'PageUp': case 'ArrowUp': case 'Backspace':
