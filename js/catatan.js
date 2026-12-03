@@ -30,7 +30,7 @@ window.CATATAN = {
       '{GAME START} After a short tutorial, each student creates a hero and chooses a level once.',
       '{PLAY} Then forty minutes of play, from the Prologue to the Epilogue. After Chapter 3, Teacher Time stops everyone, and I link the plot to growing rice.',
       '{MISSION MIRROR} After the game, students reflect privately with the Mission Mirror card.',
-      '{WORKSHEET} Then each student completes the same Story Detective Worksheet.',
+      '{WORKSHEET} Each student completes the same Story Detective Worksheet. In practice, students also filled it in while they played the game.',
       '{CLOSING} We close with one question: Is the King Crow really a bad character?'
     ],
     cek: 'Tiap → memilih kegiatan berikutnya di garis waktu 80 menit (7 kegiatan). Foto di kegiatan "Play the game" bergeser sendiri; bisa juga digeser dengan tetikus. Bagian garis waktu juga bisa diklik.'

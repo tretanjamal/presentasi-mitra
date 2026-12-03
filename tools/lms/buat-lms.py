@@ -2,7 +2,7 @@
 
 Pakai: python -I tools/lms/buat-lms.py <folder-tangkapan>
 Hasil di untuk-lms/ (tidak ikut repo GitHub):
-  MITRA-Jamaluddin-Final-Presentation.pdf   16 halaman 16:9, tautan bisa diklik, penanda bab
+  MITRA-Jamaluddin-Final-Presentation.pdf   19 halaman 16:9, tautan bisa diklik, penanda bab
   MITRA-Jamaluddin-Final-Presentation.pptx  gambar slide + naskah di catatan pembicara + klip tertanam
   MITRA-Jamaluddin-Short-Clip.mp4           klip 1 menit versi ringan (720p)
 Presentasi interaktif (index.html) tidak diubah.

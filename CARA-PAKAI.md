@@ -59,12 +59,12 @@ Bilah kontrol di bawah muncul hanya saat tetikus didekatkan ke tepi bawah layar.
 
 ## Paket untuk LMS
 Folder `untuk-lms/` berisi versi yang bisa diunggah ke LMS tanpa zip. Folder ini tidak ikut repo GitHub.
-- `MITRA-Jamaluddin-Final-Presentation.pdf`: berkas utama, 16 halaman 16:9 dengan tautan yang bisa diklik.
+- `MITRA-Jamaluddin-Final-Presentation.pdf`: berkas utama, 19 halaman 16:9 (slide "My lesson" memuat ketujuh kegiatan) dengan tautan yang bisa diklik.
 - `MITRA-Jamaluddin-Short-Clip.mp4`: klip 1 menit versi ringan (720p).
-- `MITRA-Jamaluddin-Final-Presentation.pptx`: gambar slide, naskah di catatan pembicara, dan klip tertanam di slide 14.
+- `MITRA-Jamaluddin-Final-Presentation.pptx`: gambar slide, naskah di catatan pembicara, dan klip tertanam di slide 17.
 - `Teks-untuk-LMS.txt`: judul, deskripsi, dan tautan untuk ditempel di kolom deskripsi LMS.
 
-Ajakan yang hanya berlaku di versi interaktif ("Press to begin", "click a card", "Click to enlarge") disembunyikan, dan sampul diberi alamat versi interaktif. Keenam tautan di slide penutup bisa diklik, baik di PDF maupun di PPTX. Penyesuaian ini hanya ada di tangkapan; `index.html` tidak diubah untuk itu.
+Ajakan yang hanya berlaku di versi interaktif ("Press to begin", "click a card", "Click to enlarge", panah galeri foto) disembunyikan, dan sampul diberi alamat versi interaktif. Keenam tautan di slide penutup bisa diklik, baik di PDF maupun di PPTX. Penyesuaian ini hanya ada di tangkapan; `index.html` tidak diubah untuk itu.
 
 Membuat ulang setelah slide diubah:
 1. Bila klip juga berubah, hapus `untuk-lms/MITRA-Jamaluddin-Short-Clip.mp4` terlebih dahulu.

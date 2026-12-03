@@ -9,8 +9,8 @@ const { chromium } = require('playwright');
 const path = require('path');
 const fs = require('fs');
 
-// sama dengan tools/pdf-slide.py: tiap slide, plus langkah penting di slide 2, 3 dan 4
-const HALAMAN = ['00-0', '01-0', '02-0', '02-1', '02-3', '02-4', '03-0', '03-4', '04-0', '04-1', '04-2', '04-3', '04-4', '05-0', '06-2', '07-0'];
+// tiap slide, plus langkah penting di slide 3 dan 4; slide 2 memuat ketujuh kegiatan (80 menit)
+const HALAMAN = ['00-0', '01-0', '02-0', '02-1', '02-2', '02-3', '02-4', '02-5', '02-6', '03-0', '03-4', '04-0', '04-1', '04-2', '04-3', '04-4', '05-0', '06-2', '07-0'];
 const ONLINE = 'https://yukmain.id/presentasi-mitra/';
 
 (async () => {
@@ -28,7 +28,7 @@ const ONLINE = 'https://yukmain.id/presentasi-mitra/';
     '*{transition:none!important;animation-play-state:paused!important}',
     '#hud,#progress{display:none!important}',
     // ajakan yang hanya berlaku di versi interaktif
-    '#s-plan .hint,.hint,.drag-note,.ev .zoom{display:none!important}'
+    '.hint,.drag-note,.ev .zoom,.car-hint,.car-prev,.car-next{display:none!important}'
   ].join('') });
 
   // tandai elemen yang menjadi tautan di PDF/PPTX

@@ -210,6 +210,7 @@ em { font-style: normal; color: var(--green); font-weight: 700; }
 .act-detail b { font: 780 26px/1.1 var(--display); color: var(--ink); }
 .act-detail .mins { padding: 6px 12px; border-radius: 999px; background: var(--ink); color: var(--cream); font: 760 16px/1 var(--display); }
 .act-detail p { margin-top: 7px; font: 500 20px/1.36 var(--body); color: var(--ink-2); }
+.act-detail .hl { font-weight: 700; color: var(--green); }
 .act-detail .aev { margin-top: 6px; display: inline-flex; align-items: center; gap: 8px; font: 650 18px/1 var(--display); color: var(--green); }
 .vocab8 { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 16px; }
 .vocab8 .vc { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 8px; border-radius: 14px; background: var(--card); box-shadow: var(--shadow-card); }

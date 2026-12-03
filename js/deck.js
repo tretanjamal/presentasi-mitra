@@ -344,7 +344,7 @@
     { name: 'Story Detective Worksheet', short: 'Worksheet', m: 15, color: '#22314F', ic: 'i-pencil', title: 'Story Detective Worksheet',
       photos: [['assets/img/kelas-worksheet.jpg', '<b>Individual</b>Each student writes their own answers'],
                ['assets/img/kelas-worksheet2.jpg', '<b>Same for all</b>One worksheet and one rubric for every level']],
-      text: 'Characters, setting, plot and one critical-thinking question. Same worksheet and 12-point rubric for all; only the support differs.', ev: 'Main evidence · 12-point rubric' },
+      text: 'Characters, setting, plot and one critical-thinking question; same worksheet and 12-point rubric for all. <span class="hl">In practice, students also filled it in while playing the game.</span>', ev: 'Main evidence · 12-point rubric' },
     { name: 'Closing', m: 5, color: '#B8352A', ic: 'i-chat', title: 'Closing question',
       photos: [['assets/img/kelas-refleksi.jpg', '<b>Closing question</b>Is the King Crow really a bad character?'],
                ['assets/img/bukti-refleksi.jpg', '<b>Students answer</b>Sharing ideas with the class'],
